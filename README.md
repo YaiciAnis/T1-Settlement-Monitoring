@@ -32,7 +32,7 @@ UK and Swiss markets.
 - [x] Exploratory Data Analysis
 - [x] Data Cleaning
 - [x] Business Consistency Checks
-- [ ] Feature Engineering
-- [ ] KPI Development
+- [x] Feature Engineering
+- [x] KPI Development
 - [ ] Alteryx Workflow
 - [ ] Power BI Dashboard
