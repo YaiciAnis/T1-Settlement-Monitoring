@@ -8,11 +8,12 @@ A data analytics portfolio project designed to monitor securities settlement per
 
 ## Dashboard
 
-![Power BI dashboard design preview](assets/dashboard.png)
+**[🚀 Launch the Live Interactive Dashboard](https://yaicianis.github.io/T1-Settlement-Monitoring/)**
+
+[![Power BI dashboard design preview](assets/dashboard.png)](https://yaicianis.github.io/T1-Settlement-Monitoring/)
 
 - **Power BI report:** [Download the .pbix file](T1_Settlement_Monitoring_Modern.pbix) and open it in Power BI Desktop.
-- **Interactive web dashboard:** open `docs/index.html` in your browser after downloading the repository. The same dashboard can be hosted on GitHub Pages; no Microsoft account or backend is required.
-<!-- After enabling GitHub Pages, add the public dashboard URL here. -->
+- **Interactive web dashboard:** [Explore the live report](https://yaicianis.github.io/T1-Settlement-Monitoring/) directly in your browser via GitHub Pages. No Microsoft account, installation or backend is required.
 
 Both versions display the same key indicators and allow filtering by market and asset type.
 
@@ -108,15 +109,10 @@ Download the PBIX file and open it in Power BI Desktop. The imported data can be
 
 ### Web version
 
-Open `docs/index.html` in a browser. This is a self-contained implementation with embedded synthetic analysis records, no third-party JavaScript dependencies and no server requirements.
+- **Online:** [Open the live dashboard](https://yaicianis.github.io/T1-Settlement-Monitoring/).
+- **Offline:** download the repository and open `docs/index.html` in a browser.
 
-To publish it with GitHub Pages:
-
-1. Add the `docs` folder to the root of your GitHub repository.
-2. Go to **Settings → Pages**.
-3. Select **Deploy from a branch**, then `main` and `/docs`.
-4. Save and wait for GitHub to display the public URL.
-5. Add the public URL to the Dashboard section above.
+The web version is a self-contained implementation with embedded synthetic analysis records, no third-party JavaScript dependencies and no server requirements. It is deployed on GitHub Pages from the `main` branch and the `/docs` directory.
 
 ## Author
 
